@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "795535322306",
+    "project_id": "appcomercioelectronico-a35be",
+    "storage_bucket": "appcomercioelectronico-a35be.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:795535322306:android:79e30688944412cec31f5b",
+        "android_client_info": {
+          "package_name": "com.example.appcomercioelectronicofrankblanco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS8hXrUNgi3a1DelewvRbz8pUQS5PJjSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
